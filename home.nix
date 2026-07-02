@@ -34,6 +34,12 @@
     '';
   };
 
+  programs.starship = {
+    enable = true;
+    enableZshIntegration = true;
+  };
+
+
   home.stateVersion = "24.05";
 
   # PATHの先頭にNixのprofileを持ってくる
